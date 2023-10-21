@@ -1,12 +1,18 @@
+- Only from bullet context menu (Not recognized even after DONE)
+  - `true`
+  - `false` default
+- Remove property without DONE marker: toggle [#34](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/34) 🆕
+  - `true` default
+  - `false`
 - Custom property name: string
   - `completed` default
-- Use the function to add the date to the property
+- Enable date entry into the property:boolean
   - `true` default
   - `false`
 - Create the date link: toggle
   - `true` default
   - `false`
-- Use the function to add a timestamp to the property: toggle
+- Enable timestamp entry into the property: toggle
   - `true` default
   - `false`
 - Emphasis on time in property (like below **10:00**): select [#11](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/13)
@@ -32,6 +38,3 @@
 - Insert block: Collapsed: toggle [#26](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/26)
   - `true`
   - `false` default
-- Remove property without DONE marker: toggle [#34](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/34) 🆕
-  - `true` default
-  - `false`

@@ -1,4 +1,4 @@
-- Only from bullet context menu (Not recognized even after DONE)
+- Only from bullet context menu (Not recognized even after DONE): toggle
   - `true`
   - `false` default
 - Remove property without DONE marker: toggle [#34](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/34) 🆕
@@ -6,7 +6,7 @@
   - `false`
 - Custom property name: string
   - `completed` default
-- Enable date entry into the property:boolean
+- Enable date entry into the property: toggle
   - `true` default
   - `false`
 - Create the date link: toggle

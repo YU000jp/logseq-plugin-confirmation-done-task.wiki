@@ -23,7 +23,7 @@
   - `true` default
   - `false`
   > ⚠️Logseq v0.9.11 or later
-- Timeout mode [#18](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/18)
+- Enable timeout mode [#18](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/18)
   - `true`
   - `false` default
 - Timeout (ms) when timeout mode is enabled: select [#18](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/18)

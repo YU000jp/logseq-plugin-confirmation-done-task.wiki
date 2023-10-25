@@ -1,40 +1,67 @@
-- Only from bullet context menu (Not recognized even after DONE): toggle
-  - `true`
+- Enable date entry
+  - `true` default
+  - `false`
+
+- Create the date link
+  - `true` default
+  - `false`
+
+- Omit date if same as journal
   - `false` default
-- Remove property without DONE marker: toggle [#34](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/34) 🆕
+
+- Enable timestamp entry
   - `true` default
   - `false`
-- Custom property name: string
-  - `completed` default
-- Enable date entry into the property: toggle
-  - `true` default
-  - `false`
-- Create the date link: toggle
-  - `true` default
-  - `false`
-- Enable timestamp entry into the property: toggle
-  - `true` default
-  - `false`
-- Emphasis on time in property (like below **10:00**): select [#11](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/13)
+
+- Different order (time and date)
+  - `after` default
+  - `before`
+
+- Emphasis on time in property (like below *10:00* or **10:00**)
   - `*` default
   - `**`
   - `none`
-- Small DONE property and right align: toggle [#17](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/17)
+
+- Small and right align (⚠️Logseq v0.9.11 or later)
+  - `true` default
+
+- Only from bullet context menu (Not recognized even after DONE)
+  - `false` default
+  - `true`
+
+- Remove property without DONE marker
   - `true` default
   - `false`
-  > ⚠️Logseq v0.9.11 or later
-- Enable timeout mode [#18](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/18)
-  - `true`
+
+- Enable hidden property for queries (key: "string", value: journal-day format)
+  - `true` default
+  - `false`
+
+- Before or after the content of the first line, insert the date and time
+  - `before` default
+  - `after`
+
+- Separator
+  - ` - ` default
+
+- Collapsed
   - `false` default
-- Timeout (ms) when timeout mode is enabled: select [#18](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/18)
-  - `3000`
-  - `5000` default
-  - `7000`
-  - `9000`
-- Default mode select: select [#26](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/26)
+  - `true`
+
+- Default mode select
   - `As block property` default
   - `Insert block`
   - `Update block`
-- Insert block: Collapsed: toggle [#26](https://github.com/YU000jp/logseq-plugin-confirmation-done-task/issues/26)
-  - `true`
+
+- Enable feature
   - `false` default
+  - `true`
+
+- (ms)
+  - `5000` default
+  - `3000`
+  - `7000`
+  - `9000`
+
+- Custom property name
+  - `completed` default

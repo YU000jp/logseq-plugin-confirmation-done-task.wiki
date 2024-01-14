@@ -53,15 +53,5 @@
   - `Insert block`
   - `Update block`
 
-- Enable feature
-  - `false` default
-  - `true`
-
-- (ms)
-  - `5000` default
-  - `3000`
-  - `7000`
-  - `9000`
-
 - Custom property name
   - `completed` default
